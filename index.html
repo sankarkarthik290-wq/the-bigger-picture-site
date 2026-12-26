@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>THE BIGGER PICTURE — Editorial Documentaries</title>
+  <meta name="description" content="The stories behind money, power, design, business, technology, and ambition. An independent editorial documentary media brand." />
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --surface: #12161c;
+      --border: #232a34;
+      --text: #f4f1ea;
+      --muted: #a6adb8;
+      --accent: #c5a059;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .wrap { width: 100%; max-width: 960px; margin: 0 auto; padding: 0 24px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 24px 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .wordmark {
+      font-family: Georgia, "Times New Roman", serif;
+      letter-spacing: 0.14em;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .wordmark span { color: var(--accent); margin-right: 10px; }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      letter-spacing: 0.04em;
+    }
+    nav a:hover { color: var(--accent); }
+    main { flex: 1; padding: 72px 0 64px; }
+    .kicker {
+      font-size: 0.78rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.1rem, 4.5vw, 3.4rem);
+      font-weight: 600;
+      line-height: 1.15;
+      max-width: 780px;
+      margin-bottom: 24px;
+    }
+    .lead {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 680px;
+      margin-bottom: 48px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+      margin-bottom: 48px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--accent);
+      padding: 22px;
+      border-radius: 2px;
+    }
+    .card h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .notice {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 20px 24px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .notice strong { color: var(--text); }
+    .notice a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(197, 160, 89, 0.45); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    footer .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap brand">
+      <a class="wordmark" href="./"><span>[BP]</span>THE BIGGER PICTURE</a>
+      <nav aria-label="Primary">
+        <a href="./privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <p class="kicker">Independent Documentary Media Brand</p>
+      <h1>The stories behind money, power, design, and ambition.</h1>
+      <p class="lead">
+        THE BIGGER PICTURE produces researched long-form video essays and documentaries exploring how extraordinary institutions, cities, brands, and technologies actually work.
+      </p>
+
+      <section class="grid" aria-label="Editorial Pillars">
+        <article class="card">
+          <h2>Business &amp; Money</h2>
+          <p>Pricing power, corporate strategy, capital allocation, and the economics behind global institutions.</p>
+        </article>
+        <article class="card">
+          <h2>Architecture &amp; Cities</h2>
+          <p>Urban economics, infrastructure engineering, civic planning, and landmark construction.</p>
+        </article>
+        <article class="card">
+          <h2>Luxury &amp; Design</h2>
+          <p>Craftsmanship, scarcity mechanics, industrial design, and high-margin brand heritage.</p>
+        </article>
+        <article class="card">
+          <h2>Technology &amp; Ambition</h2>
+          <p>Deep-tech industries, aerospace, engineering breakthroughs, and systems shaping the future.</p>
+        </article>
+      </section>
+
+      <section class="notice">
+        <strong>Publishing Tool Disclosure:</strong> This site serves as the public information page and privacy policy for <strong>The Bigger Picture Publisher</strong>, a private, single-owner internal publishing and analytics integration for our YouTube channel. Read our <a href="./privacy.html">Privacy Policy</a>.
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap row">
+      <span>&copy; 2026 THE BIGGER PICTURE</span>
+      <a href="./privacy.html">Privacy Policy &amp; Google API Disclosure</a>
+    </div>
+  </footer>
+</body>
+</html>
