@@ -1,0 +1,444 @@
+{
+  "channel_id": "UCzl8K84nE-2MjR6FpxbpQbg",
+  "channel_handle": "@thebiggerpicture-w4o",
+  "channel_url": "https://www.youtube.com/@thebiggerpicture-w4o",
+  "playlist_url": "https://www.youtube.com/playlist?list=PLVsKtYAycTrA",
+  "site_url": "https://sankarkarthik290-wq.github.io/the-bigger-picture-site",
+  "episodes": [
+    {
+      "slug": "ep01-rolex-engineered-scarcity",
+      "video_id": "kHhLKsbO8vM",
+      "title": "How Rolex Engineered the World's Most Profitable Scarcity",
+      "pillar": "business",
+      "pillar_label": "BUSINESS & MONEY",
+      "summary": "Most luxury houses answer to quarterly earnings calls. Rolex answers to a charitable foundation in Geneva. Using Morgan Stanley and LuxeConsult Swiss watch reports, corporate filings, and horological history from 1905 to 2025, THE BIGGER PICTURE examines how vertical integration, restrained supply, and the Bucherer acquisition turned precision watches into a CHF 11 billion wholesale fortress.",
+      "tags": [
+        "Rolex",
+        "luxury economics",
+        "business documentary",
+        "Hans Wilsdorf Foundation",
+        "Swiss watch industry",
+        "scarcity",
+        "Bucherer",
+        "Morgan Stanley LuxeConsult",
+        "The Bigger Picture"
+      ],
+      "publish_at": "2026-12-27T15:12:43Z",
+      "privacy_status": "public",
+      "chapters": [
+        {
+          "title": "A London Importer With No Factory"
+        },
+        {
+          "title": "The Charity That Owns a Titan"
+        },
+        {
+          "title": "Vertical Integration & Real Scale"
+        },
+        {
+          "title": "The Bucherer Move & The Real Insight"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Morgan Stanley & LuxeConsult Annual Swiss Watch Industry Report (2025 & 2026 Editions)",
+          "publisher": "Morgan Stanley / LuxeConsult (summarised by Revolution Watch & Monochrome)",
+          "date": "2025-2026",
+          "url": "https://revolutionwatch.com/",
+          "facts": "Wholesale revenue estimates CHF 8.05B (2021), CHF 9.3B (2022), CHF 10.1B (2023), CHF 10.58B (2024), ~CHF 11.0B (2025); implied retail CHF 15.45B-15.5B (2024); ~1.24M watches (2023), ~1,176,000 watches (2024); ~32% Swiss luxury retail share (2024), gaining +90 bps in 2025; Cartier ~CHF 3.5B (8.7% share), Audemars Piguet ~CHF 2.6B (2025, ~72,000 watches)."
+        },
+        {
+          "title": "Hans Wilsdorf Foundation Corporate Profile",
+          "publisher": "Fondation Hans Wilsdorf (Geneva)",
+          "date": "2025",
+          "url": "https://www.hanswilsdorf.ch/",
+          "facts": "Founded in 1945 in Carouge/Geneva. Sole 100% owner of Rolex SA since Hans Wilsdorf's death in 1960; profits fund philanthropic and charitable causes rather than public equity shareholders."
+        },
+        {
+          "title": "Rolex SA Historical Archive & Acquisitions",
+          "publisher": "Rolex Official History / Public Corporate Announcements",
+          "date": "2023-2025",
+          "url": "https://www.rolex.com/about-rolex",
+          "facts": "Wilsdorf & Davis founded London 1905; Rolex trademark 1908; relocated to Geneva 1919; Oyster waterproof case 1926; Mercedes Gleitze English Channel swim 1927; Perpetual rotor 1931; acquired movement maker Aegler 2004; acquired retailer Bucherer August 2023; CHF 1 billion Bulle manufacture under construction."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Who actually owns Rolex?",
+          "a": "Since 1960, 100% of Rolex SA has been owned by the Fondation Hans Wilsdorf, a private charitable foundation registered in Geneva, Switzerland."
+        },
+        {
+          "q": "How does Rolex maintain scarcity and pricing power?",
+          "a": "Vertical Swiss manufacturing, independent foundation ownership free from quarterly Wall Street pressure, controlled authorized dealer allocation, and the Bucherer retail acquisition."
+        }
+      ],
+      "shorts": [
+        {
+          "short_id": "ep01-short-01-charity-monopoly",
+          "video_id": "v9jVRaLtQXQ",
+          "title": "A Charity Owns 100% of Rolex",
+          "publish_at": null,
+          "privacy_status": "public"
+        },
+        {
+          "short_id": "ep01-short-02-waitlist-math",
+          "video_id": "2bsAponXKfs",
+          "title": "Rolex Sold Fewer Watches and Made More Money",
+          "publish_at": "2026-12-28T14:00:00Z",
+          "privacy_status": "private"
+        },
+        {
+          "short_id": "ep01-short-03-bucherer-power-move",
+          "video_id": "qS95hppHmZU",
+          "title": "Why Rolex Quietly Bought the World's Biggest Watch Retailer",
+          "publish_at": "2026-12-30T14:00:00Z",
+          "privacy_status": "private"
+        }
+      ]
+    },
+    {
+      "slug": "ep02-singapore-impossible-wealth",
+      "video_id": "WJNoYmata9s",
+      "title": "How Singapore Turned Zero Resources Into Extraordinary Wealth",
+      "pillar": "architecture",
+      "pillar_label": "ARCHITECTURE & CITIES",
+      "summary": "In August 1965, Singapore became an independent island nation with no oil, no minerals, insufficient fresh water, and roughly $516 in GDP per capita. Using World Bank, SingStat, CEIC, MPA, PSA, and HDB records, THE BIGGER PICTURE reveals how maritime engineering, land reclamation, public housing finance, and sovereign capital turned city planning into macroeconomic wealth.",
+      "tags": [
+        "Singapore",
+        "urban development",
+        "architecture documentary",
+        "Tuas Mega Port",
+        "HDB housing",
+        "economic history",
+        "infrastructure",
+        "city planning",
+        "The Bigger Picture"
+      ],
+      "publish_at": "2026-12-29T14:00:00Z",
+      "privacy_status": "private",
+      "chapters": [
+        {
+          "title": "From Trading Post to Sovereign Strait"
+        },
+        {
+          "title": "Manufacturing Land & Social Stability"
+        },
+        {
+          "title": "Institutional Capital & The Vertical Skyline"
+        },
+        {
+          "title": "Urban Design as Economic Software"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Singapore GDP per Capita Historical & 2025 Series",
+          "publisher": "World Bank / SingStat / CEIC / Macrotrends",
+          "date": "2024-2025",
+          "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=SG",
+          "facts": "GDP per capita ~$428 (1960), ~$516 (1965), $86,383 (2023), $94,897 (2024), $98,878 (Dec 2025, CEIC/SingStat)."
+        },
+        {
+          "title": "Maritime & Port Authority of Singapore (MPA) & PSA Container Throughput & Tuas Mega Port",
+          "publisher": "MPA Singapore / PSA Singapore / U.S. International Trade Administration",
+          "date": "2024-2025",
+          "url": "https://www.mpa.gov.sg/",
+          "facts": "Crossed 40 million TEUs annual throughput in 2024 (record). Tuas Mega Port: 4 phases, >USD 20B investment, world's largest fully automated container terminal; reached 10M cumulative TEUs by Feb 2025; targeting 65 million TEUs/year by the 2040s."
+        },
+        {
+          "title": "Housing & Development Board (HDB) & Land Reclamation Statistics",
+          "publisher": "HDB Singapore / Singapore Land Authority",
+          "date": "2024-2025",
+          "url": "https://www.hdb.gov.sg/",
+          "facts": "HDB founded 1960; houses ~80% of resident population with ~90% resident homeownership. Sustained land reclamation expanded area by >20-25% from ~581.5 km2 (1965) to >730 km2. Institutional pillars: CPF, Temasek Holdings (1974), GIC (1981), Changi Airport (1981), Marina Bay Sands (2010), Gardens by the Bay (2012)."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How did Singapore grow from a low-income port to over $98,000 GDP per capita?",
+          "a": "By combining strategic maritime trade position along the Strait of Malacca, rule-of-law institutions, sovereign housing/land planning, and disciplined long-term capital investment."
+        },
+        {
+          "q": "Does Singapore have major natural resources?",
+          "a": "No. Singapore lacks oil, minerals, and agricultural land, making human capital, logistics infrastructure, and financial trust its primary economic engines."
+        }
+      ],
+      "shorts": [
+        {
+          "short_id": "ep02-short-01-428-to-98k",
+          "video_id": "pz4lwjAYLvQ",
+          "title": "From $516 to $98,878 With Zero Oil",
+          "publish_at": "2026-12-31T14:00:00Z",
+          "privacy_status": "private"
+        }
+      ]
+    },
+    {
+      "slug": "ep03-luxury-economics-destruction",
+      "video_id": null,
+      "title": "Why Luxury Brands Refuse to Discount",
+      "pillar": "luxury",
+      "pillar_label": "LUXURY & DESIGN",
+      "summary": "In July 2018, Burberry disclosed burning £28.6 million of unsold stock in a single year — exposing an uncomfortable truth about high-margin luxury economics. Using official Hermès and LVMH FY 2025 filings, Richemont buyback records, Thorstein Veblen's pricing theory, and the EU ESPR destruction ban taking effect July 19, 2026, THE BIGGER PICTURE unpacks why luxury houses protect price integrity above all else.",
+      "tags": [
+        "luxury economics",
+        "Burberry",
+        "Hermes",
+        "LVMH",
+        "Richemont",
+        "Veblen goods",
+        "EU ESPR 2026",
+        "luxury design documentary",
+        "The Bigger Picture"
+      ],
+      "publish_at": null,
+      "privacy_status": "upcoming",
+      "chapters": [
+        {
+          "title": "Why Ordinary Sales Break Luxury"
+        },
+        {
+          "title": "It Was Never Just One Brand"
+        },
+        {
+          "title": "The Margin Machine"
+        },
+        {
+          "title": "The Law Finally Steps In"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Burberry FY 2017–18 Annual Report Disclosure & September 2018 Pledge",
+          "publisher": "Burberry Group plc / The Guardian / BBC / AFP",
+          "date": "2018-07 to 2018-09",
+          "url": "https://www.theguardian.com/business/2018/jul/19/burberry-burns-bags-clothes-and-perfume-worth-millions",
+          "facts": "Burberry disclosed destroying £28.6 million (~USD 37M) of unsold clothes, accessories, and perfume in FY 2017-18; pledged to stop destroying unsaleable finished products in September 2018."
+        },
+        {
+          "title": "Richemont Luxury Watch Buybacks (2016–2018)",
+          "publisher": "Financial Times / Reuters / Public Filings",
+          "date": "2018",
+          "url": "https://www.richemont.com/",
+          "facts": "Richemont repurchased roughly €480 million of unsold luxury watches (including Cartier, Piaget, Vacheron Constantin) from wholesalers during 2016-2018 to dismantle/recycle precious materials and prevent grey-market discounting."
+        },
+        {
+          "title": "Hermès FY 2025 Annual Results & LVMH Key Figures FY 2023–2025",
+          "publisher": "Hermès International (Feb 12, 2026) & LVMH Moët Hennessy Louis Vuitton",
+          "date": "2026-02",
+          "url": "https://finance.hermes.com/",
+          "facts": "Hermès FY 2025: revenue €16,002M (vs €15,170M in 2024), cost of sales €4,623M, gross margin €11,379M (~71.1%), recurring operating income €6.6B (41% operating margin), net profit €4.5B. LVMH: revenue €86,153M (2023), €84,683M (2024), €80,807M (2025); gross margin 69% (2023), 67% (2024), 66% (2025) (€59.3B / €56.8B / €53.5B)."
+        },
+        {
+          "title": "France AGEC Law (2020-105) & EU ESPR (2024/1781) Delegated Reg (EU 2026/296)",
+          "publisher": "European Commission / Légifrance",
+          "date": "2022-01 to 2026-02",
+          "url": "https://commission.europa.eu/",
+          "facts": "France AGEC law banned destruction of unsold non-food consumer goods effective Jan 1, 2022. EU ESPR + Delegated Reg EU 2026/296 (adopted Feb 9, 2026) bans destruction of unsold apparel, clothing accessories, and footwear for large enterprises from July 19, 2026 (medium firms July 19, 2030), plus mandatory annual discard disclosures."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Why do luxury brands avoid steep discounts on unsold inventory?",
+          "a": "Deep clearance sales erode brand equity, train customers to wait for markdowns, and damage the scarcity perception that underpins high gross margins."
+        }
+      ],
+      "shorts": []
+    },
+    {
+      "slug": "ep04-ikea-flat-pack-economics",
+      "video_id": null,
+      "title": "How IKEA Engineered Global Flat-Pack Profitability",
+      "pillar": "business",
+      "pillar_label": "BUSINESS & MONEY",
+      "summary": "Most furniture brands design a product, add factory margins, and pass shipping costs to the buyer. IKEA starts with the price tag and works backward. Using Inter IKEA Group financial summaries from FY23 to FY26, Ingka Group reports, and corporate history since 1943, THE BIGGER PICTURE unpacks the flat-pack logistics engine, the 3% franchise architecture, and why two foundations lock out Wall Street.",
+      "tags": [
+        "IKEA",
+        "business model",
+        "flat pack",
+        "supply chain",
+        "Inter IKEA",
+        "Ingka Group",
+        "retail economics",
+        "business documentary",
+        "The Bigger Picture"
+      ],
+      "publish_at": null,
+      "privacy_status": "upcoming",
+      "chapters": [
+        {
+          "title": "Unscrewing the Table Legs"
+        },
+        {
+          "title": "The Two-Foundation Fortress"
+        },
+        {
+          "title": "Follow the Margin Dip"
+        },
+        {
+          "title": "The Hidden Advantage"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Inter IKEA Group Financial Summary FY25 & FY24",
+          "publisher": "Inter IKEA Group",
+          "date": "2024-2025",
+          "url": "https://www.inter.ikea.com/en/newsroom/inter-ikea-group-reports-resilient-fy25-results-amid-global-challenges",
+          "facts": "Inter IKEA Group total revenues EUR 29.1B (FY23), EUR 26.5B (FY24), EUR 26.3B (FY25). FY25 operating income EUR 1.7B (FY24: EUR 2.3B), net profit EUR 1.5B (FY24: EUR 2.2B). FY24 wholesale prices cut 10% (15% full-year effect). Total retail sales EUR 45.1B (FY24), EUR 44.6B (FY25); 915M store visits FY25 vs 899M FY24; 66 new sales locations opened."
+        },
+        {
+          "title": "FY26 in Review — Inter IKEA Group",
+          "publisher": "Inter IKEA Group",
+          "date": "2026",
+          "url": "https://www.inter.ikea.com/en/performance/fy26-in-review",
+          "facts": "Combined retail sales across 13 franchisee groups reached EUR 43.8B in FY26 (ended 31 August 2026) across more than 780 sales locations in 64 markets."
+        },
+        {
+          "title": "IKEA Global Corporate Structure & Museum History",
+          "publisher": "IKEA Global / Inter IKEA Systems B.V.",
+          "date": "2025",
+          "url": "https://www.ikea.com/global/en/our-business/how-we-work/year-in-review-fy25/",
+          "facts": "Founded 1943 by Ingvar Kamprad in Smaland, Sweden; first showroom Almhult 1953; flat-pack LOVET table legs removed 1956; Kungens Kurva self-serve warehouse 1965; Stichting INGKA Foundation (1982) owns Ingka Group; Interogo Foundation (1989) owns Inter IKEA Group; franchisees pay a 3% franchise fee on retail sales."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How does IKEA keep furniture prices low globally?",
+          "a": "Through democratic design (setting the target price before engineering the product), flat-pack shipping density, self-assembly labor transfer, and foundation-steered supply-chain scale."
+        }
+      ],
+      "shorts": []
+    },
+    {
+      "slug": "ep05-supertall-skyscrapers-economics",
+      "video_id": null,
+      "title": "Why Cities Keep Building Supertall Skyscrapers Beyond Economic Logic",
+      "pillar": "architecture",
+      "pillar_label": "ARCHITECTURE & CITIES",
+      "summary": "Above roughly sixty floors, steel, wind engineering, and elevator cores stop obeying simple rent-per-square-foot math. Yet cities keep pushing past 300, 500, and 800 metres. Using CTBUH height data, Turner & Townsend tall-building cost guides, and project figures for Burj Khalifa and One Vanderbilt, THE BIGGER PICTURE explores the hidden economics of supertall towers.",
+      "tags": [
+        "supertall skyscrapers",
+        "architecture economics",
+        "Burj Khalifa",
+        "One Vanderbilt",
+        "urban planning",
+        "CTBUH",
+        "real estate",
+        "architecture documentary",
+        "The Bigger Picture"
+      ],
+      "publish_at": null,
+      "privacy_status": "upcoming",
+      "chapters": [
+        {
+          "title": "The Height Tax"
+        },
+        {
+          "title": "Two Ways the Math Works"
+        },
+        {
+          "title": "When the Economics Break"
+        },
+        {
+          "title": "What a Skyline Really Sells"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Burj Khalifa Official Height & Floor Data",
+          "publisher": "Council on Tall Buildings and Urban Habitat (CTBUH)",
+          "date": "2010-2026",
+          "url": "https://www.skyscrapercenter.com/",
+          "facts": "Burj Khalifa architectural height 828m (tip 829.8m), 163 floors, opened Jan 2010, top occupied floor ~584.5m, ~244m vanity/non-occupiable spire height, reported tower/project cost USD 1.5B, developed by Emaar Properties."
+        },
+        {
+          "title": "One Vanderbilt Development & Valuation Record",
+          "publisher": "SL Green Realty / Public Disclosures",
+          "date": "2020-2025",
+          "url": "https://www.slgreen.com/",
+          "facts": "One Vanderbilt (Midtown Manhattan), 427m architectural spire (397m roof), opened Sep 2020, total cost USD 3.31B including USD 220M Grand Central transit improvements; valued at USD 4.7B when Mori Building bought an 11% stake in Nov 2024."
+        },
+        {
+          "title": "Tall Buildings Construction Guide 2026 — Dubai",
+          "publisher": "Turner & Townsend",
+          "date": "2026",
+          "url": "https://reports.turnerandtownsend.com/tall-buildings-construction-guide-2026/dubai",
+          "facts": "Dubai 2025 office shell-and-core GIA costs AED 5,500-6,500/m2 (20-60 storeys) rising to AED 5,900-7,000/m2 over 60 floors; residential AED 5,000-6,450/m2 rising to AED 6,000-7,500/m2 over 60 floors; up from AED 4,100-4,800/m2 offices in 2020."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Are supertall skyscrapers always profitable real estate investments?",
+          "a": "Not necessarily. Above certain heights, elevator core loss, wind engineering, and structural steel costs rise sharply unless prime urban land values and landmark rent premiums offset them."
+        }
+      ],
+      "shorts": []
+    },
+    {
+      "slug": "ep06-commercial-space-launch-economics",
+      "video_id": null,
+      "title": "How Reusable Rockets Rewrote the Economics of Orbit",
+      "pillar": "technology",
+      "pillar_label": "TECHNOLOGY & AMBITION",
+      "summary": "For sixty years, humanity threw away every orbital rocket after one ten-minute climb — like scrapping a jetliner after one transatlantic flight. Using BryceTech 2025 global orbital launch reviews, FAA Aerospace Forecast data, and Falcon 9 flight records through 2026, THE BIGGER PICTURE examines how reusable boosters flipped spaceflight from state prestige into high-cadence industrial economics.",
+      "tags": [
+        "reusable rockets",
+        "space economics",
+        "Falcon 9",
+        "commercial space",
+        "BryceTech",
+        "FAA",
+        "orbital launch",
+        "technology documentary",
+        "The Bigger Picture"
+      ],
+      "publish_at": null,
+      "privacy_status": "upcoming",
+      "chapters": [
+        {
+          "title": "Why Old Space Was Expensive"
+        },
+        {
+          "title": "Cadence Turns Into a Moat"
+        },
+        {
+          "title": "What Happens Next"
+        },
+        {
+          "title": "The Real Meaning of Cheap Orbit"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Orbital Launches Year in Review 2025",
+          "publisher": "BryceTech",
+          "date": "2026",
+          "url": "https://brycetech.com/reports/report-documents/global-orbital-activity-2025/",
+          "facts": "325 global orbital launches and 4,544 spacecraft deployed in 2025 (~25% jump in launches and ~54% jump in spacecraft vs 2024). Commercial providers conducted 87% of orbital launches; communications satellites accounted for 83% of spacecraft; small satellites (<1,200 kg) were 98% of spacecraft; SpaceX launched 85% of all spacecraft."
+        },
+        {
+          "title": "Commercial Space — FAA Aerospace Forecast FY2025",
+          "publisher": "Federal Aviation Administration (FAA)",
+          "date": "2025",
+          "url": "https://www.faa.gov/data_research/aviation/aerospace_forecasts/2025-commercial-space.pdf",
+          "facts": "FY2024 FAA-licensed launch breakdown led by SpaceX (118 licensed operations), Rocket Lab (12), Virgin Galactic (4), Blue Origin (3), Other (5)."
+        },
+        {
+          "title": "Falcon 9 & Global Orbital Launch Flight Records",
+          "publisher": "SpaceX / Payload Space / Public Launch Logs",
+          "date": "2024-2026",
+          "url": "https://www.spacex.com/launches",
+          "facts": "SpaceX flew 134 Falcon launches in 2024 (132 Falcon 9, 2 Falcon Heavy) and 165 Falcon 9 launches in 2025 (170 total incl. 5 Starship). Cumulative Falcon 9 first-stage booster landings reached 688 of 701 attempts (98.15%), with 663/669 (99.1%) on Block 5 and 661 booster re-flights."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How did reusable rockets change the space launch market?",
+          "a": "First-stage booster recovery shifted orbital launch from disposable government hardware toward high-cadence commercial freight, compressing cost per kilogram and expanding satellite networks."
+        }
+      ],
+      "shorts": []
+    }
+  ]
+}

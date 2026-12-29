@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sankarkarthik290-wq.github.io/the-bigger-picture-site/sitemap.xml
