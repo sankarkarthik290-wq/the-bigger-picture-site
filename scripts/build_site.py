@@ -149,7 +149,7 @@ def render_header(prefix: str = "./") -> str:
       <a href="{prefix}#episodes">Documentaries</a>
       <a href="{prefix}#shorts">Shorts</a>
       <a href="{prefix}privacy.html">Privacy Policy</a>
-      <a class="btn-cta" href="https://www.youtube.com/@thebiggerpicture-w4o" target="_blank" rel="noopener">Subscribe on YouTube</a>
+      <a class="btn-cta" href="https://www.youtube.com/@biggerpicturemedia-u4o" target="_blank" rel="noopener">Subscribe on YouTube</a>
     </nav>
   </div>
 </header>"""
@@ -399,7 +399,7 @@ def build_site(feed_entries: list[dict[str, Any]] | None = None) -> dict[str, An
           <p class="kicker">Independent Documentary Media Brand</p>
           <h1>The stories behind money, power, design, and ambition.</h1>
           <p class="lead">Researched motion-graphics documentaries breaking down how extraordinary companies, cities, luxury brands, and engineering systems actually work.</p>
-          <a class="btn-cta" style="display:inline-block;text-decoration:none;" href="https://www.youtube.com/@thebiggerpicture-w4o" target="_blank" rel="noopener">Watch &amp; Subscribe on YouTube</a>
+          <a class="btn-cta" style="display:inline-block;text-decoration:none;" href="https://www.youtube.com/@biggerpicturemedia-u4o" target="_blank" rel="noopener">Watch &amp; Subscribe on YouTube</a>
         </div>
         <div>{hero_embed}</div>
       </section>
