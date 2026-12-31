@@ -8,7 +8,7 @@
     {
       "slug": "ep01-rolex-engineered-scarcity",
       "video_id": "kHhLKsbO8vM",
-      "title": "How Rolex Engineered the World's Most Profitable Scarcity",
+      "title": "Why You Can't Buy a Rolex (Even With Cash)",
       "pillar": "business",
       "pillar_label": "BUSINESS & MONEY",
       "summary": "Most luxury houses answer to quarterly earnings calls. Rolex answers to a charitable foundation in Geneva. Using Morgan Stanley and LuxeConsult Swiss watch reports, corporate filings, and horological history from 1905 to 2025, THE BIGGER PICTURE examines how vertical integration, restrained supply, and the Bucherer acquisition turned precision watches into a CHF 11 billion wholesale fortress.",
@@ -99,7 +99,7 @@
     {
       "slug": "ep02-singapore-impossible-wealth",
       "video_id": "WJNoYmata9s",
-      "title": "How Singapore Turned Zero Resources Into Extraordinary Wealth",
+      "title": "How Singapore Went From $516 to $98,878 With Zero Oil",
       "pillar": "architecture",
       "pillar_label": "ARCHITECTURE & CITIES",
       "summary": "In August 1965, Singapore became an independent island nation with no oil, no minerals, insufficient fresh water, and roughly $516 in GDP per capita. Using World Bank, SingStat, CEIC, MPA, PSA, and HDB records, THE BIGGER PICTURE reveals how maritime engineering, land reclamation, public housing finance, and sovereign capital turned city planning into macroeconomic wealth.",
@@ -170,13 +170,27 @@
           "title": "From $516 to $98,878 With Zero Oil",
           "publish_at": "2026-12-31T14:00:00Z",
           "privacy_status": "private"
+        },
+        {
+          "short_id": "ep02-short-02-tuas-mega-port",
+          "video_id": "_wqurUvgnBs",
+          "title": "Singapore's $20B Automated Mega Port",
+          "publish_at": "2027-01-01T18:00:00Z",
+          "privacy_status": "private"
+        },
+        {
+          "short_id": "ep02-short-03-hdb-housing-engine",
+          "video_id": "_qQ9p6pNYck",
+          "title": "Why 80% of Singapore Lives in Public Housing",
+          "publish_at": "2027-01-03T18:00:00Z",
+          "privacy_status": "private"
         }
       ]
     },
     {
       "slug": "ep03-luxury-economics-destruction",
-      "video_id": null,
-      "title": "Why Luxury Brands Refuse to Discount",
+      "video_id": "Qa_M8drXRp0",
+      "title": "Why Luxury Brands Burn Millions Instead of Going on Sale",
       "pillar": "luxury",
       "pillar_label": "LUXURY & DESIGN",
       "summary": "In July 2018, Burberry disclosed burning £28.6 million of unsold stock in a single year — exposing an uncomfortable truth about high-margin luxury economics. Using official Hermès and LVMH FY 2025 filings, Richemont buyback records, Thorstein Veblen's pricing theory, and the EU ESPR destruction ban taking effect July 19, 2026, THE BIGGER PICTURE unpacks why luxury houses protect price integrity above all else.",
@@ -191,8 +205,8 @@
         "luxury design documentary",
         "The Bigger Picture"
       ],
-      "publish_at": null,
-      "privacy_status": "upcoming",
+      "publish_at": "2026-12-29T14:00:00Z",
+      "privacy_status": "private",
       "chapters": [
         {
           "title": "Why Ordinary Sales Break Luxury"
@@ -243,12 +257,34 @@
           "a": "Deep clearance sales erode brand equity, train customers to wait for markdowns, and damage the scarcity perception that underpins high gross margins."
         }
       ],
-      "shorts": []
+      "shorts": [
+        {
+          "short_id": "ep03-short-01-burberry-28m",
+          "video_id": "AVof06CPpRA",
+          "title": "Why Burberry Burned £28.6 Million of New Goods",
+          "publish_at": "2026-12-31T14:00:00Z",
+          "privacy_status": "private"
+        },
+        {
+          "short_id": "ep03-short-02-hermes-71-margin",
+          "video_id": "YFy16b2FuVs",
+          "title": "The 71.1% Gross Margin Luxury Protects",
+          "publish_at": "2027-01-02T14:00:00Z",
+          "privacy_status": "private"
+        },
+        {
+          "short_id": "ep03-short-03-eu-july-2026-ban",
+          "video_id": "X1G8tdl5gxs",
+          "title": "Europe Just Outlawed Burning Unsold Luxury Clothes",
+          "publish_at": "2027-01-04T14:00:00Z",
+          "privacy_status": "private"
+        }
+      ]
     },
     {
       "slug": "ep04-ikea-flat-pack-economics",
-      "video_id": null,
-      "title": "How IKEA Engineered Global Flat-Pack Profitability",
+      "video_id": "VdGiaAh7El8",
+      "title": "Why IKEA Cut Its Own Profits on Purpose",
       "pillar": "business",
       "pillar_label": "BUSINESS & MONEY",
       "summary": "Most furniture brands design a product, add factory margins, and pass shipping costs to the buyer. IKEA starts with the price tag and works backward. Using Inter IKEA Group financial summaries from FY23 to FY26, Ingka Group reports, and corporate history since 1943, THE BIGGER PICTURE unpacks the flat-pack logistics engine, the 3% franchise architecture, and why two foundations lock out Wall Street.",
@@ -263,8 +299,8 @@
         "business documentary",
         "The Bigger Picture"
       ],
-      "publish_at": null,
-      "privacy_status": "upcoming",
+      "publish_at": "2027-01-02T14:00:00Z",
+      "privacy_status": "private",
       "chapters": [
         {
           "title": "Unscrewing the Table Legs"
@@ -308,12 +344,34 @@
           "a": "Through democratic design (setting the target price before engineering the product), flat-pack shipping density, self-assembly labor transfer, and foundation-steered supply-chain scale."
         }
       ],
-      "shorts": []
+      "shorts": [
+        {
+          "short_id": "ep04-short-01-table-leg-moat",
+          "video_id": "w2USUOnjL40",
+          "title": "How Unscrewing Four Table Legs Built a EUR 44B Giant",
+          "publish_at": "2027-01-01T14:00:00Z",
+          "privacy_status": "private"
+        },
+        {
+          "short_id": "ep04-short-02-two-foundations",
+          "video_id": "XdD-FJAqyb0",
+          "title": "Why You Can't Buy IKEA Stock on Wall Street",
+          "publish_at": "2027-01-03T14:00:00Z",
+          "privacy_status": "private"
+        },
+        {
+          "short_id": "ep04-short-03-profit-cut-on-purpose",
+          "video_id": "XXTYoRQGlY4",
+          "title": "IKEA Cut Its Own Profit From EUR 2.2B to 1.5B on Purpose",
+          "publish_at": "2027-01-05T14:00:00Z",
+          "privacy_status": "private"
+        }
+      ]
     },
     {
       "slug": "ep05-supertall-skyscrapers-economics",
       "video_id": null,
-      "title": "Why Cities Keep Building Supertall Skyscrapers Beyond Economic Logic",
+      "title": "Why Supertall Skyscrapers Almost Always Lose Money",
       "pillar": "architecture",
       "pillar_label": "ARCHITECTURE & CITIES",
       "summary": "Above roughly sixty floors, steel, wind engineering, and elevator cores stop obeying simple rent-per-square-foot math. Yet cities keep pushing past 300, 500, and 800 metres. Using CTBUH height data, Turner & Townsend tall-building cost guides, and project figures for Burj Khalifa and One Vanderbilt, THE BIGGER PICTURE explores the hidden economics of supertall towers.",
@@ -378,7 +436,7 @@
     {
       "slug": "ep06-commercial-space-launch-economics",
       "video_id": null,
-      "title": "How Reusable Rockets Rewrote the Economics of Orbit",
+      "title": "Why One Company Now Controls 85% of Space",
       "pillar": "technology",
       "pillar_label": "TECHNOLOGY & AMBITION",
       "summary": "For sixty years, humanity threw away every orbital rocket after one ten-minute climb — like scrapping a jetliner after one transatlantic flight. Using BryceTech 2025 global orbital launch reviews, FAA Aerospace Forecast data, and Falcon 9 flight records through 2026, THE BIGGER PICTURE examines how reusable boosters flipped spaceflight from state prestige into high-cadence industrial economics.",
@@ -436,6 +494,282 @@
         {
           "q": "How did reusable rockets change the space launch market?",
           "a": "First-stage booster recovery shifted orbital launch from disposable government hardware toward high-cadence commercial freight, compressing cost per kilogram and expanding satellite networks."
+        }
+      ],
+      "shorts": []
+    },
+    {
+      "slug": "ep07-neom-the-line-megaproject-economics",
+      "video_id": null,
+      "title": "What Actually Happened to Saudi Arabia's $500B Mirror City",
+      "pillar": "architecture",
+      "pillar_label": "ARCHITECTURE & CITIES",
+      "summary": "In 2017, Saudi Arabia announced NEOM, a 500-billion-dollar flagship region anchored by The Line: twin mirrored walls stretching 170 kilometres across the desert, 500 metres tall and just 200 metres wide. By 2024 and 2025, reporting from Bloomberg and the Financial Times revealed the 2030 first phase had narrowed to 2.4 kilometres — 1.4 percent of the full length — while Saudi Arabia's Public Investment Fund launched a formal strategic review. Bigger Picture Media investigates the physics, capital math, and Vision 2030 reality behind the world's most ambitious urban experiment.",
+      "tags": [
+        "NEOM",
+        "The Line",
+        "Saudi Arabia megaproject",
+        "Vision 2030",
+        "architecture economics",
+        "urban planning",
+        "megaprojects",
+        "PIF",
+        "Bigger Picture Media"
+      ],
+      "publish_at": null,
+      "privacy_status": "upcoming",
+      "chapters": [
+        {
+          "title": "Why Draw a City as a Straight Line"
+        },
+        {
+          "title": "The Narrowing Timeline"
+        },
+        {
+          "title": "What Phasing Actually Means"
+        },
+        {
+          "title": "The Hidden Lesson of Gigaprojects"
+        }
+      ],
+      "sources": [
+        {
+          "title": "The Line Design Specifications & Footprint",
+          "publisher": "Atlas of Urban Tech / NEOM Public Releases",
+          "date": "2022-2026",
+          "url": "https://atlasofurbantech.org/cases/sau-neom-theline/",
+          "facts": "Planned car-free linear city extending 170 km from the Red Sea to NEOM mountains, 200 m wide, 500 m tall twin mirrored walls, 34 sq km ground footprint, original vision for 9 million residents; NEOM announced in 2017 with $500 billion backing."
+        },
+        {
+          "title": "End of The Line & Scaling Back Reporting",
+          "publisher": "Financial Times & Construction Briefing (citing Bloomberg)",
+          "date": "2024-2025",
+          "url": "https://www.constructionbriefing.com/news/plans-to-build-saudi-arabias-170km-linear-city-the-line-scaled-back/8036596.article",
+          "facts": "2030 first phase reported scaled back to approximately 2.4 km (~1.4% of 170 km) and roughly 300,000 residents (versus earlier 1.5 million 2030 goal), with long-term full-build cost estimates reported as high as $1.5 trillion. Also see FT investigation: https://ig.ft.com/saudi-neom-line/."
+        },
+        {
+          "title": "PIF Strategic Feasibility Review of The Line",
+          "publisher": "Construction Week Online / Logistics Middle East",
+          "date": "2025",
+          "url": "https://www.constructionweekonline.com/gigaprojects/saudi-arabia-orders-feasibility-review-of-neoms-futuristic-city-the-line",
+          "facts": "In July 2025, Saudi Arabia's Public Investment Fund launched a formal strategic feasibility review of The Line to evaluate economic viability, engineering complexity, and capital allocation priorities under Vision 2030."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What happened to NEOM's 170 km The Line?",
+          "a": "By 2024–2025, reporting from Bloomberg and the Financial Times indicated the 2030 first phase narrowed to roughly 2.4 km (~1.4% of 170 km) and ~300,000 residents while Saudi Arabia's PIF ran a formal strategic feasibility review."
+        },
+        {
+          "q": "How much was The Line originally budgeted to cost?",
+          "a": "NEOM launched in 2017 with a $500B headline backing, while long-term full-build cost estimates reported for The Line rose as high as $1.5 trillion."
+        }
+      ],
+      "shorts": []
+    },
+    {
+      "slug": "ep08-asml-monopoly-on-light",
+      "video_id": null,
+      "title": "Why One Dutch Company Controls Every AI Chip on Earth",
+      "pillar": "technology",
+      "pillar_label": "TECHNOLOGY & AMBITION",
+      "summary": "Every frontier smartphone processor and AI accelerator traces upstream to one quiet town in the Netherlands: Veldhoven. Using ASML's FY 2024 and FY 2025 SEC/annual filings and TrendForce lithography reviews, Bigger Picture Media unpacks how firing lasers at 50,000 molten tin droplets a second created a €32.7 billion hardware monopoly that neither rival firms nor superpower budgets can easily copy.",
+      "tags": [
+        "ASML",
+        "EUV lithography",
+        "AI chips",
+        "semiconductor monopoly",
+        "High-NA EUV",
+        "Carl Zeiss",
+        "technology documentary",
+        "economics",
+        "Bigger Picture Media"
+      ],
+      "publish_at": null,
+      "privacy_status": "upcoming",
+      "chapters": [
+        {
+          "title": "The Impossible Light Source"
+        },
+        {
+          "title": "The Financial Fortress"
+        },
+        {
+          "title": "Why Cash Alone Can't Copy It"
+        },
+        {
+          "title": "The Real Meaning of a Bottleneck"
+        }
+      ],
+      "sources": [
+        {
+          "title": "ASML FY 2025 Financial Results & Annual Report",
+          "publisher": "ASML Holding N.V. Investor Relations",
+          "date": "2026-01-28",
+          "url": "https://investor.asml.com/news-releases/news-release-details/q4-2025-financial-results",
+          "facts": "FY 2025 total net sales EUR 32.7B, net income EUR 9.6B, Q4 2025 net sales EUR 9.7B with 52.2% gross margin; proposed 2025 dividend EUR 7.50/share (+17% vs 2024)."
+        },
+        {
+          "title": "ASML FY 2024 Results & High-NA EUV Revenue Recognition",
+          "publisher": "ASML Holding N.V. / SEC EDGAR",
+          "date": "2025-01-29",
+          "url": "https://investor.asml.com/news-releases/news-release-details/q4-2024-financial-results",
+          "facts": "FY 2024 total net sales EUR 28.3B, net income EUR 7.6B, gross margin 51.3%; revenue recognized on first two High-NA EUV systems (~$380M–$400M per machine); AI flagged as core structural growth driver. SEC filing: https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/pressreleasefinancialresul.htm."
+        },
+        {
+          "title": "ASML EUV Dominance & Lithography Technical Barriers",
+          "publisher": "TrendForce",
+          "date": "2025-12-23",
+          "url": "https://www.trendforce.com/insights/asml-euv",
+          "facts": "13.5 nm EUV wavelength (1/14th of traditional DUV) produced via two-stage CO2 laser vaporizing 50,000 molten tin droplets/sec inside vacuum; reflective optics manufactured exclusively with Carl Zeiss; ~180 metric tons per system shipped aboard three Boeing 747 cargo jets containing 100,000+ components from ~1,200 suppliers."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Why is ASML a monopoly in advanced AI chipmaking?",
+          "a": "ASML is the sole commercial builder of Extreme Ultraviolet (EUV) lithography systems (13.5 nm wavelength, 50,000 molten tin laser pulses/sec), relying on exclusive Carl Zeiss optics and 1,200+ specialist suppliers."
+        },
+        {
+          "q": "How much does an ASML High-NA EUV machine cost?",
+          "a": "Each next-generation High-NA EUV lithography system sells for roughly $380M–$400M and ships across three Boeing 747 cargo jets."
+        }
+      ],
+      "shorts": []
+    },
+    {
+      "slug": "ep09-formula-1-billion-dollar-turnaround",
+      "video_id": null,
+      "title": "How Formula 1 Turned Losing Teams Into $3B Franchises",
+      "pillar": "business",
+      "pillar_label": "BUSINESS & MONEY",
+      "summary": "For decades, Formula 1 followed a ruthless economic rule: whoever spent the most won — and everyone else bled cash. Using Liberty Media's FY 2024 and FY 2025 SEC 10-K filings, FIA cost cap regulations, and the 2026–2030 Concorde Agreement, Bigger Picture Media unpacks how one accounting rule turned money-burning racing teams into scarce multi-billion-dollar global franchises.",
+      "tags": [
+        "Formula 1",
+        "F1 business",
+        "Liberty Media",
+        "F1 cost cap",
+        "Concorde Agreement",
+        "sports economics",
+        "business documentary",
+        "FWONA",
+        "Bigger Picture Media"
+      ],
+      "publish_at": null,
+      "privacy_status": "upcoming",
+      "chapters": [
+        {
+          "title": "Why the Old Model Broke"
+        },
+        {
+          "title": "Follow the $4.48 Billion"
+        },
+        {
+          "title": "Scarcity as a Weapon"
+        },
+        {
+          "title": "The Hidden Lesson of Scarcity"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Liberty Media Corporation FY 2025 Form 10-K",
+          "publisher": "U.S. Securities and Exchange Commission (SEC EDGAR)",
+          "date": "2026-03-26",
+          "url": "https://www.sec.gov/Archives/edgar/data/1560385/000110465926020653/lmca-20251231x10k.htm",
+          "facts": "Formula One Group revenue grew from $1.15B (2020) to $2.14B (2021), $2.57B (2022), $3.22B (2023), $3.65B (2024), and $4.48B (2025, incl. primary F1 revenue $3.09B, other F1 $787M, and first partial-year MotoGP contribution $325M); F1 Adjusted OIBDA $946M in FY 2025."
+        },
+        {
+          "title": "Liberty Media Corporation FY 2024 Form 10-K",
+          "publisher": "Liberty Media Investor Relations",
+          "date": "2025-02-27",
+          "url": "https://www.libertymedia.com/investors/financial-information/sec-filings/content/0001558370-25-001830/0001558370-25-001830.pdf",
+          "facts": "Acquired Formula 1 in 2017 (~$8B enterprise value incl. debt); 24-race global calendar across five continents with multi-year race hosting fees, media rights, sponsorships, and Paddock Club hospitality."
+        },
+        {
+          "title": "FIA Cost Cap & 2026–2030 Concorde Agreement Summary",
+          "publisher": "RTR Sports Marketing / Market Data Forecast",
+          "date": "2025-2026",
+          "url": "https://rtrsports.com/en/blog/f1-and-budget-cap-the-winning-formula/",
+          "facts": "Cost cap launched at $145M (2021), lowered to $140M (2022) and $135M (2023–2025), and reset to $215M in 2026 under broader included costs (such as depreciation); driver salaries, top 3 executives, and marketing excluded. New 11-team 2026–2030 Concorde Agreement completed Dec 2025; new-entry anti-dilution fee jumped from $200M to reported ~$450M for Cadillac's 11th grid slot."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How did Formula 1 teams become multi-billion-dollar franchises?",
+          "a": "The FIA cost cap ($145M in 2021 down to $135M in 2023–2025, reset to $215M broader scope in 2026) capped spending while Liberty Media grew F1 revenue from $1.15B (2020) to $4.48B (2025), turning losses into durable profits."
+        },
+        {
+          "q": "How much is the new Formula 1 expansion entry fee?",
+          "a": "Under the 2026–2030 11-team Concorde Agreement, the reported anti-dilution fee jumped from $200M to roughly $450M for Cadillac's 11th grid slot."
+        }
+      ],
+      "shorts": []
+    },
+    {
+      "slug": "ep10-artificial-islands-economics",
+      "video_id": null,
+      "title": "Why $20 Billion Artificial Islands Keep Sinking",
+      "pillar": "architecture",
+      "pillar_label": "ARCHITECTURE & CITIES",
+      "summary": "When coastal land runs out, cities build new land straight out of the sea. Yet two famous multi-billion-dollar islands tell opposite financial stories: Dubai's Palm Jumeirah required 94 million cubic metres of sand and created global waterfront equity, while Japan's $20 billion Kansai International Airport has sunk 11 to 12 metres into soft clay. Using European Investment Bank filings, global dredging reports, and engineering settlement records, Bigger Picture Media unpacks when artificial islands pay back — and when the seabed wins.",
+      "tags": [
+        "artificial islands",
+        "land reclamation",
+        "Kansai International Airport",
+        "Palm Jumeirah",
+        "Maasvlakte 2",
+        "megaproject economics",
+        "coastal engineering",
+        "architecture documentary",
+        "Bigger Picture Media"
+      ],
+      "publish_at": null,
+      "privacy_status": "upcoming",
+      "chapters": [
+        {
+          "title": "The Real Price of Fake Land"
+        },
+        {
+          "title": "Three Islands, Three Business Models"
+        },
+        {
+          "title": "The Forever Liability"
+        },
+        {
+          "title": "The Hidden Lesson of Geography"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Global Dredging Equipment & Land Reclamation Report",
+          "publisher": "Business Research Insights",
+          "date": "2026-11-03",
+          "url": "https://www.businessresearchinsights.com/market-reports/dredging-equipment-market-101277",
+          "facts": "Palm Jumeirah in Dubai required ~94 million cubic metres of sand (plus ~7 million tonnes of rock and 11 km breakwater; reported project cost ~$12B, 2001–2006). Rotterdam's Maasvlakte 2 created ~2,000 hectares of new port and industrial land from the North Sea. Global dredging market estimated at $6.19B in 2026."
+        },
+        {
+          "title": "EUR 900M EIB Financing for Maasvlakte 2",
+          "publisher": "European Investment Bank (EIB)",
+          "date": "2008-01-10",
+          "url": "https://www.eib.org/en/press/all/2008-004-eib-provides-eur-900m-for-the-new-port-area-maasvlakte-2-in-rotterdam",
+          "facts": "Maasvlakte 2 expansion (2,000 hectares gross) backed by Port of Rotterdam Authority, seawall works, and ~4.2M TEU initial container terminal capacity with ongoing coastal nourishment and environmental maintenance commitments."
+        },
+        {
+          "title": "Kansai International Airport Settlement & Engineering Record",
+          "publisher": "Karmactive / Seasia / Structural Monitoring Reports",
+          "date": "2024-2026",
+          "url": "https://www.karmactive.com/kansai-international-airports-20-billion-sinking-dilemma-11-meters-down-in-30-years/",
+          "facts": "Opened Sep 4, 1994 in Osaka Bay at ~$20B cost using 180M m3 of fill and 1M–2.2M vertical sand drains; soft Holocene/Pleistocene clay compressed faster than 5.7m forecast (8.2m by 1999, 11–12m+ over 30 years), requiring adjustable hydraulic jack columns and continuous seawall upgrades while handling 34M+ passengers in 2025."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Why has Kansai International Airport sunk over 12 metres?",
+          "a": "Built on compressible soft clay in Osaka Bay using 180 million cubic metres of fill, Kansai compressed faster than its initial 5.7 m forecast (8.2 m by 1999, 11–12 m+ over 30 years), requiring adjustable hydraulic jack columns and continuous seawall upgrades."
+        },
+        {
+          "q": "How do profitable artificial islands differ from struggling ones?",
+          "a": "Port expansions like Rotterdam's Maasvlakte 2 tie reclamation directly to high-throughput freight revenue (~4.2M TEU initial capacity), whereas prestige builds face lasting maintenance and subsidence costs unless land premiums stay high."
         }
       ],
       "shorts": []
