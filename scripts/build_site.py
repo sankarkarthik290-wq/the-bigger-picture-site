@@ -17,6 +17,7 @@ from __future__ import annotations
 import html
 import json
 import sys
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import UTC, datetime
@@ -101,14 +102,51 @@ footer a:hover { color: var(--accent); }
 """
 
 
-def fetch_feed_entries(url: str = FEED_URL, timeout_s: int = 12) -> list[dict[str, Any]]:
+def _parse_iso_utc(value: Any) -> datetime | None:
+    s = str(value or "").strip()
+    if not s:
+        return None
+    if s.endswith("Z"):
+        s = s[:-1] + "+00:00"
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "TheBiggerPictureSiteBot/1.0"})
-        with urllib.request.urlopen(req, timeout=timeout_s) as resp:  # nosec B310
-            xml_bytes = resp.read()
+        dt = datetime.fromisoformat(s)
+        return dt.astimezone(UTC) if dt.tzinfo else dt.replace(tzinfo=UTC)
+    except ValueError:
+        return None
+
+
+def _is_published_by_time(item: dict[str, Any], now_utc: datetime) -> bool:
+    pub_dt = _parse_iso_utc(item.get("publish_at"))
+    return pub_dt is not None and pub_dt <= now_utc
+
+
+def fetch_feed_entries(url: str = FEED_URL, timeout_s: int = 12) -> list[dict[str, Any]]:
+    xml_bytes: bytes | None = None
+    last_exc: Exception | None = None
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "BiggerPictureMediaSiteBot/1.1",
+            "Accept": "application/atom+xml, application/xml;q=0.9, */*;q=0.1",
+        },
+    )
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout_s) as resp:  # nosec B310
+                xml_bytes = resp.read()
+            if xml_bytes:
+                break
+        except Exception as exc:
+            last_exc = exc
+            if attempt == 0:
+                time.sleep(2)
+    if not xml_bytes:
+        print(f"WARN: YouTube Atom feed fetch skipped ({last_exc}); using catalog.json baseline.")
+        return []
+    try:
         root = ET.fromstring(xml_bytes)  # nosec B314
     except Exception as exc:
-        print(f"WARN: YouTube Atom feed fetch skipped ({exc}); using catalog.json baseline.")
+        print(f"WARN: YouTube Atom feed parse skipped ({exc}); using catalog.json baseline.")
         return []
 
     entries: list[dict[str, Any]] = []
@@ -159,7 +197,7 @@ def render_footer(prefix: str = "./") -> str:
     return f"""
 <footer>
   <div class="wrap row">
-    <span>&copy; 2026 THE BIGGER PICTURE &middot; Independent Editorial Documentaries</span>
+    <span>&copy; 2026–2027 Bigger Picture Media &middot; Independent Editorial Documentaries</span>
     <span>
       <a href="{prefix}rss.xml">RSS</a> &middot;
       <a href="{prefix}sitemap.xml">Sitemap</a> &middot;
@@ -305,21 +343,47 @@ def build_site(feed_entries: list[dict[str, Any]] | None = None) -> dict[str, An
             )
             known_doc_ids.add(fe["video_id"])
 
-    live_docs = [e for e in episodes if e.get("video_id") and (e.get("privacy_status") == "public" or e["video_id"] in feed_by_id)]
+    now_utc = datetime.now(UTC)
+    live_docs = [
+        e
+        for e in episodes
+        if e.get("video_id")
+        and (
+            e.get("privacy_status") == "public"
+            or e["video_id"] in feed_by_id
+            or _is_published_by_time(e, now_utc)
+        )
+    ]
     upcoming_docs = [e for e in episodes if e not in live_docs]
-    live_shorts = [e for e in feed_entries if e["is_short"]]
-    if not live_shorts:
-        for e in episodes:
-            for sh in e.get("shorts", []):
-                if sh.get("privacy_status") == "public" and sh.get("video_id"):
-                    live_shorts.append(
-                        {
-                            "video_id": sh["video_id"],
-                            "title": sh["title"],
-                            "url": f"https://www.youtube.com/shorts/{sh['video_id']}",
-                            "thumbnail": f"https://i.ytimg.com/vi/{sh['video_id']}/hqdefault.jpg",
-                        }
-                    )
+
+    shorts_by_id: dict[str, dict[str, Any]] = {}
+    for fe in feed_entries:
+        if fe["is_short"]:
+            shorts_by_id[fe["video_id"]] = {
+                "video_id": fe["video_id"],
+                "title": fe["title"],
+                "published": fe.get("published") or "",
+                "url": fe["url"],
+                "thumbnail": fe["thumbnail"],
+            }
+    for e in episodes:
+        for sh in e.get("shorts", []):
+            sid = sh.get("video_id")
+            if not sid or sid in shorts_by_id:
+                continue
+            if sh.get("privacy_status") == "public" or _is_published_by_time(sh, now_utc):
+                shorts_by_id[sid] = {
+                    "video_id": sid,
+                    "title": sh["title"],
+                    "published": sh.get("publish_at") or "2026-12-27T15:12:45Z",
+                    "url": f"https://www.youtube.com/shorts/{sid}",
+                    "thumbnail": f"https://i.ytimg.com/vi/{sid}/hqdefault.jpg",
+                }
+    live_shorts = sorted(
+        shorts_by_id.values(),
+        key=lambda x: str(x.get("published") or ""),
+        reverse=True,
+    )
 
     ep_dir = ROOT / "episodes"
     ep_dir.mkdir(parents=True, exist_ok=True)
@@ -372,7 +436,7 @@ def build_site(feed_entries: list[dict[str, Any]] | None = None) -> dict[str, An
         f'<a class="short-card" href="{_esc(sh["url"])}" target="_blank" rel="noopener">'
         f'<img src="{_esc(sh["thumbnail"])}" alt="{_esc(sh["title"])}" loading="lazy" />'
         f'<span class="badge">YouTube Short</span><strong>{_esc(sh["title"])}</strong></a>'
-        for sh in live_shorts[:8]
+        for sh in live_shorts[:12]
     )
 
     index_html = f"""<!doctype html>

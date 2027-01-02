@@ -370,7 +370,7 @@
     },
     {
       "slug": "ep05-supertall-skyscrapers-economics",
-      "video_id": null,
+      "video_id": "CuCZijQ1Kcs",
       "title": "Why Supertall Skyscrapers Almost Always Lose Money",
       "pillar": "architecture",
       "pillar_label": "ARCHITECTURE & CITIES",
@@ -386,8 +386,8 @@
         "architecture documentary",
         "The Bigger Picture"
       ],
-      "publish_at": null,
-      "privacy_status": "upcoming",
+      "publish_at": "2027-01-05T14:00:00Z",
+      "privacy_status": "private",
       "chapters": [
         {
           "title": "The Height Tax"
@@ -431,7 +431,29 @@
           "a": "Not necessarily. Above certain heights, elevator core loss, wind engineering, and structural steel costs rise sharply unless prime urban land values and landmark rent premiums offset them."
         }
       ],
-      "shorts": []
+      "shorts": [
+        {
+          "short_id": "ep05-short-01-vanity-height",
+          "video_id": "9r33b220_9c",
+          "title": "244 Metres of the Burj Khalifa Holds Zero Tenants",
+          "publish_at": "2027-01-06T14:00:00Z",
+          "privacy_status": "private"
+        },
+        {
+          "short_id": "ep05-short-02-height-cost-jump",
+          "video_id": "M4M_IQa22K4",
+          "title": "Why Shorter Skyscrapers Cost Double in New York",
+          "publish_at": "2027-01-07T14:00:00Z",
+          "privacy_status": "private"
+        },
+        {
+          "short_id": "ep05-short-03-60-floor-wall",
+          "video_id": "Nprj6bUnZ9A",
+          "title": "The 60-Floor Wall Where Skyscraper Profits Break",
+          "publish_at": "2027-01-08T14:00:00Z",
+          "privacy_status": "private"
+        }
+      ]
     },
     {
       "slug": "ep06-commercial-space-launch-economics",
